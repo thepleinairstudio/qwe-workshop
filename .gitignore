@@ -1,0 +1,11 @@
+# исходники и сборка — не публикуем
+src/
+build.sh
+*.src
+*.bak
+# данные игрока — НИКОГДА не в репо
+config/
+*.json.bak
+qwe_workshop_core.dat.new
+*.zip
+__pycache__/
