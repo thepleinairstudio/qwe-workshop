@@ -54,8 +54,8 @@
    "name": "ЧБ Риелторка",
    "sub": "Риелторское агентство в чёрно-белом стиле",
    "place": "Риелторское агентство, Лас-Вентурас",
-   "size": "6.3 МБ",
-   "ver": "1.0",
+   "size": "6.5 МБ",
+   "ver": "1.1",
    "seo": "чб риелторка риэлторка риелтор риэлтор агентство недвижимость интерьер чёрно белый черно белая монохром мрамор лв лас вентурас realty office interior bw black white тёмный офис звезда",
    "files": [
     {
@@ -139,6 +139,14 @@
      "dst": "modloader/QWE BW Realty Props/readme.txt"
     },
     {
+     "src": "qwe_agencychart.dff",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_agencychart.dff"
+    },
+    {
+     "src": "qwe_chart.txd",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_chart.txd"
+    },
+    {
      "src": "qwe_bw_realty.lua",
      "dst": "moonloader/QWE BW Realty.lua"
     }
@@ -155,8 +163,8 @@
     "paperchase_glass.dff": 21308,
     "paperchase_stairs.dff": 93521,
     "paperchaseBits.txd": 646284,
-    "qwe_agency_props.ide": 138,
-    "dynamic2.col": 113832,
+    "qwe_agency_props.ide": 180,
+    "dynamic2.col": 113952,
     "qwe_agencydoor.dff": 1675,
     "qwe_agencyexit.dff": 3995,
     "qwe_chromestar.dff": 26331,
@@ -164,7 +172,9 @@
     "qwe_exit.txd": 1192,
     "qwe_star.txd": 884,
     "props_readme.txt": 45,
-    "qwe_bw_realty.lua": 16081
+    "qwe_agencychart.dff": 15580,
+    "qwe_chart.txd": 174980,
+    "qwe_bw_realty.lua": 16195
    },
    "legacy": [
     "modloader/QWE Realty Premium Test/papaerchaseoffice.txd",
@@ -187,13 +197,42 @@
     "modloader/QWE Agency Props Startup/gta3.img/qwe_exit.txd",
     "modloader/QWE Agency Props Startup/gta3.img/qwe_star.txd",
     "modloader/QWE Agency Props Startup/readme.txt",
-    "moonloader/QWE Realty Clean Floor.lua",
-    "moonloader/QWE Realty Furniture.lua",
-    "moonloader/QWE Realty Native Props.lua"
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_agencychart.dff",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_chart.txd",
+    "moonloader/QWE Realty.lua"
    ],
-   "card": null,
-   "shots": [],
-   "about": "Полностью новый вид риелторского агентства: белый мрамор на полу, тёмные стены и мебель, дымчатое стекло. Вместо домиков на стойках крутятся серые звёзды, мусор с пола убран.",
+   "card": [
+    "bw_realty_card.png",
+    640,
+    464
+   ],
+   "shots": [
+    [
+     "bw_realty_1.png",
+     1190,
+     863,
+     "Вход в зал с макетом города"
+    ],
+    [
+     "bw_realty_2.png",
+     1190,
+     861,
+     "Холл агентства"
+    ],
+    [
+     "bw_realty_3.png",
+     1190,
+     861,
+     "Кабинет риелтора"
+    ],
+    [
+     "bw_realty_4.png",
+     1190,
+     863,
+     "Холл, вид на выход"
+    ]
+   ],
+   "about": "Полностью новый вид риелторского агентства: белый мрамор на полу, тёмные стены и мебель, дымчатое стекло. Вместо домиков на стойках крутятся серые звёзды, значок доходов серый, стрелка выхода белая, мусор с пола убран.",
    "facts": [
     [
      "EYE",
