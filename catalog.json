@@ -46,6 +46,178 @@
    ]
   },
   {
+   "id": "cs_phoenix",
+   "kind": "skin",
+   "min": "1.1.3",
+   "ready": true,
+   "name": "Phoenix",
+   "sub": "Террорист из Counter-Strike",
+   "game": "Counter-Strike",
+   "files": [
+    "cs_phoenix.dff",
+    "cs_phoenix.txd"
+   ],
+   "bytes": {
+    "cs_phoenix.dff": 547319,
+    "cs_phoenix.txd": 699248
+   },
+   "size": "1.2 МБ",
+   "ver": "1.0",
+   "seo": "кс cs ксс css counter strike counter-strike контр страйк каэс cs source cs 1.6 террорист террор terrorist бандит мужской скин мужик парень солдат боец военный феникс phoenix connexion балаклава маска",
+   "def": {
+    "mid": 285,
+    "model": "swat",
+    "txd": "swat",
+    "name": "SWAT",
+    "folder": "QWE CS Phoenix"
+   },
+   "after": "cs_phoenix_after.png",
+   "about": "Боец группировки Phoenix Connexion из Counter-Strike. Ставится на скин, который надет на вас сейчас.",
+   "facts": [
+    [
+     "EYE",
+     "Видите только вы — у других игроков скин обычный"
+    ],
+    [
+     "FOLDER",
+     "Файлы игры не меняются: заменка лежит отдельной папкой"
+    ],
+    [
+     "POWER_OFF",
+     "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
+   "id": "cs_leet",
+   "kind": "skin",
+   "min": "1.1.3",
+   "ready": true,
+   "name": "Elite Crew",
+   "sub": "Террорист из Counter-Strike в очках",
+   "game": "Counter-Strike",
+   "files": [
+    "cs_leet.dff",
+    "cs_leet.txd"
+   ],
+   "bytes": {
+    "cs_leet.dff": 532883,
+    "cs_leet.txd": 710316
+   },
+   "size": "1.2 МБ",
+   "ver": "1.0",
+   "seo": "кс cs ксс css counter strike counter-strike контр страйк каэс cs source cs 1.6 террорист террор terrorist бандит мужской скин мужик парень солдат боец военный элита elite crew leet 1337 l33t очки борода араб",
+   "def": {
+    "mid": 285,
+    "model": "swat",
+    "txd": "swat",
+    "name": "SWAT",
+    "folder": "QWE CS Elite Crew"
+   },
+   "after": "cs_leet_after.png",
+   "about": "Боец группировки Elite Crew из Counter-Strike, в тёмных очках. Ставится на скин, который надет на вас сейчас.",
+   "facts": [
+    [
+     "EYE",
+     "Видите только вы — у других игроков скин обычный"
+    ],
+    [
+     "FOLDER",
+     "Файлы игры не меняются: заменка лежит отдельной папкой"
+    ],
+    [
+     "POWER_OFF",
+     "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
+   "id": "cs_arctic",
+   "kind": "skin",
+   "min": "1.1.3",
+   "ready": true,
+   "name": "Arctic",
+   "sub": "Террорист из Counter-Strike в светлой форме",
+   "game": "Counter-Strike",
+   "files": [
+    "cs_arctic.dff",
+    "cs_arctic.txd"
+   ],
+   "bytes": {
+    "cs_arctic.dff": 521743,
+    "cs_arctic.txd": 699248
+   },
+   "size": "1.2 МБ",
+   "ver": "1.0",
+   "seo": "кс cs ксс css counter strike counter-strike контр страйк каэс cs source cs 1.6 террорист террор terrorist бандит мужской скин мужик парень солдат боец военный арктика arctic avengers зима зимний снег белый камуфляж",
+   "def": {
+    "mid": 285,
+    "model": "swat",
+    "txd": "swat",
+    "name": "SWAT",
+    "folder": "QWE CS Arctic"
+   },
+   "after": "cs_arctic_after.png",
+   "about": "Боец группировки Arctic Avengers из Counter-Strike, в светлой зимней форме. Ставится на скин, который надет на вас сейчас.",
+   "facts": [
+    [
+     "EYE",
+     "Видите только вы — у других игроков скин обычный"
+    ],
+    [
+     "FOLDER",
+     "Файлы игры не меняются: заменка лежит отдельной папкой"
+    ],
+    [
+     "POWER_OFF",
+     "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
+   "id": "cs_guerilla",
+   "kind": "skin",
+   "min": "1.1.3",
+   "ready": true,
+   "name": "Guerilla",
+   "sub": "Партизан из Counter-Strike",
+   "game": "Counter-Strike",
+   "files": [
+    "cs_guerilla.dff",
+    "cs_guerilla.txd"
+   ],
+   "bytes": {
+    "cs_guerilla.dff": 580246,
+    "cs_guerilla.txd": 699248
+   },
+   "size": "1.2 МБ",
+   "ver": "1.0",
+   "seo": "кс cs ксс css counter strike counter-strike контр страйк каэс cs source cs 1.6 террорист террор terrorist бандит мужской скин мужик парень солдат боец военный партизан guerilla guerrilla warfare герилья бандана джунгли",
+   "def": {
+    "mid": 285,
+    "model": "swat",
+    "txd": "swat",
+    "name": "SWAT",
+    "folder": "QWE CS Guerilla"
+   },
+   "after": "cs_guerilla_after.png",
+   "about": "Боец группировки Guerilla Warfare из Counter-Strike. Ставится на скин, который надет на вас сейчас.",
+   "facts": [
+    [
+     "EYE",
+     "Видите только вы — у других игроков скин обычный"
+    ],
+    [
+     "FOLDER",
+     "Файлы игры не меняются: заменка лежит отдельной папкой"
+    ],
+    [
+     "POWER_OFF",
+     "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
    "id": "bw_realty",
    "kind": "int",
    "pack": true,
@@ -202,33 +374,33 @@
     "moonloader/QWE Realty.lua"
    ],
    "card": [
-    "bw_realty_card.png",
-    640,
-    464
+    "bw_realty_v3_card.png",
+    810,
+    966
    ],
    "shots": [
     [
-     "bw_realty_1.png",
-     1190,
-     863,
+     "bw_realty_v2_1.png",
+     1200,
+     840,
      "Вход в зал с макетом города"
     ],
     [
-     "bw_realty_2.png",
-     1190,
-     861,
+     "bw_realty_v2_2.png",
+     1200,
+     840,
      "Холл агентства"
     ],
     [
-     "bw_realty_3.png",
-     1190,
-     861,
+     "bw_realty_v2_3.png",
+     1200,
+     840,
      "Кабинет риелтора"
     ],
     [
-     "bw_realty_4.png",
-     1190,
-     863,
+     "bw_realty_v2_4.png",
+     1200,
+     840,
      "Холл, вид на выход"
     ]
    ],
@@ -245,6 +417,178 @@
     [
      "POWER_OFF",
      "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
+   "id": "bear_graphite",
+   "kind": "acc",
+   "pack": true,
+   "min": "1.1.3",
+   "ready": true,
+   "ver": "1.1",
+   "name": "Медведь · Тёмный графит",
+   "sub": "11 легендарных аксессуаров",
+   "place": "Сет Медведя",
+   "size": "13.6 МБ",
+   "seo": "медведь сет мишка bear графит чёрный тёмный багровый красный легендарный аксессуары акс нимб броня топор плащ наплечник шлем аура пентаграмма дым",
+   "legacy": [
+    "modloader/QWE Graphite Bear/accessories.img/obj90.txd",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_bearaura.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_bearaxe3.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_belt3.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_boots3.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_marmlet3.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_mcap3.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90_mshoulder3.dff",
+    "modloader/QWE Graphite Bear/accessories.img/obj90a_nimbus3.dff",
+    "modloader/QWE Graphite Bear/models/effects.fxp",
+    "modloader/QWE Graphite Bear/models/effectsPC.txd"
+   ],
+   "files": [
+    {
+     "src": "obj90.txd",
+     "dst": "modloader/QWE Graphite Bear/accessories.img/obj90.txd"
+    },
+    {
+     "src": "obj90_bearaura.dff",
+     "img": true
+    },
+    {
+     "src": "obj90_bearaxe3.dff",
+     "img": true
+    },
+    {
+     "src": "obj90_belt3.dff",
+     "img": true
+    },
+    {
+     "src": "obj90_boots3.dff",
+     "img": true
+    },
+    {
+     "src": "obj90_marmlet3.dff",
+     "img": true
+    },
+    {
+     "src": "obj90_mcap3.dff",
+     "img": true
+    },
+    {
+     "src": "obj90_mshoulder3.dff",
+     "img": true
+    },
+    {
+     "src": "obj90a_nimbus3.dff",
+     "img": true
+    },
+    {
+     "src": "bear_fx.txt",
+     "dst": "modloader/QWE Graphite Bear/models/effects.fxp",
+     "fx": "fxp"
+    },
+    {
+     "src": "bear_sigil.bin",
+     "dst": "modloader/QWE Graphite Bear/models/effectsPC.txd",
+     "fx": "txd"
+    }
+   ],
+   "bytes": {
+    "obj90.txd": 13520808,
+    "obj90_bearaura.dff": 772,
+    "obj90_bearaxe3.dff": 146800,
+    "obj90_belt3.dff": 52696,
+    "obj90_boots3.dff": 42956,
+    "obj90_marmlet3.dff": 88072,
+    "obj90_mcap3.dff": 48860,
+    "obj90_mshoulder3.dff": 77988,
+    "obj90a_nimbus3.dff": 92096,
+    "bear_fx.txt": 61624,
+    "bear_sigil.bin": 87568
+   },
+   "img": {
+    "file": "models/accessories.img",
+    "models": [
+     [
+      "obj90_bearaura.dff",
+      2048,
+      "21c586c95d050529b2cc026790cd68216341c02b6b2f698c9216b5de08bc43d3",
+      "29de8228e8f57104448de4616de2b7f09b92d84e2d03965bcac55a08a04e5db6"
+     ],
+     [
+      "obj90_bearaxe3.dff",
+      147456,
+      "b12798320dcb5d64a4a7a2c744fe5a0a04ba84668c8ff7ef68a1a4177585eb67",
+      "f5e7f3bb4ebcea0c4f379f9f51f47f43df7eb0ffe2cf761119baeb6d3dda3b40"
+     ],
+     [
+      "obj90_belt3.dff",
+      53248,
+      "a866b108543e37c0b6ca7b6f2e89b9b56cec5d1c6bc8a50890aeb8d704baced8",
+      "6eaa766ba456d74728fb0f32f589a3de63bcc17ab7302bc7ec0ec902b397ea6a"
+     ],
+     [
+      "obj90_boots3.dff",
+      43008,
+      "88440af803e385449ef15aa25a42b8193e6ff756be3be63aca15fb47f6c6e08d",
+      "b9d181b49b2cfbaa0f7080929dce1dfe765a8553897ce1936a1f6d4b63aa0cfb"
+     ],
+     [
+      "obj90_marmlet3.dff",
+      90112,
+      "2ab6c7ef5db2851aea8a4a19c02d9e2df3e3ab505dc401586f6208edcb8c2771",
+      "c4e2cef5d66e06a5891fb576a46b1cd5f7c121b9a9265333f1909649fed26d0e"
+     ],
+     [
+      "obj90_mcap3.dff",
+      49152,
+      "d053ea48fbbaf69ca9aca0f783f8f68fa0b08ddac349dac66beb80adc59f794e",
+      "18c7edfdf77594a42cd6938f20009baf271038e49b5f85568110fd347ce1e3f1"
+     ],
+     [
+      "obj90_mshoulder3.dff",
+      79872,
+      "69d664b84a62182a1f21a79caf4ebfc42c491a5891e76ad29f9494668352bd6b",
+      "3a79ba3b0a2d6c22b60ff9733c50af431e3fd3ea8a0aef3b278e72a2d5947c74"
+     ],
+     [
+      "obj90a_nimbus3.dff",
+      92160,
+      "f83d3b3b85922b20ab417d693264e85def915859dcd48350a949d2d2222c2d88",
+      "26968704c4c02adefe78556e22d547de22e99ef04322b4790e0f7751fbb1f9ca"
+     ]
+    ]
+   },
+   "card": [
+    "bear_graphite_card.png",
+    670,
+    816
+   ],
+   "shots": [
+    [
+     "bear_graphite_1.png",
+     884,
+     1288,
+     "Сет целиком"
+    ]
+   ],
+   "about": "Весь сет Медведя в новом цвете: тёмный графит вместо светлого металла, багровое свечение, красный дым и аура с пентаграммой при беге.",
+   "facts": [
+    [
+     "GEM",
+     "11 предметов сета"
+    ],
+    [
+     "EYE",
+     "Видите только вы"
+    ],
+    [
+     "FIRE",
+     "Купол при беге багровый и у других игроков"
+    ],
+    [
+     "POWER_OFF",
+     "При выключении и удалении всё возвращается как было"
     ]
    ]
   }
