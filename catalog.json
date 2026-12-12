@@ -1,5 +1,5 @@
 {
- "_help": "Каталог QWE Workshop. Новая заменка: файлы в moonloader/resource/qwe_workshop/items/<id>/, превью в .../previews/, запись сюда. Сменили файлы — обновите bytes; сменили картинку — дайте ей новое имя. hidden: true — убрать из Мастерской (у кого стоит, останется в «Моих модах»). min — нужна версия скрипта не ниже.",
+ "_help": "Каталог QWE Workshop. Новая заменка: файлы в moonloader/resource/qwe_workshop/items/<id>/, превью в .../previews/, запись сюда. Сменили файлы — обновите bytes; сменили картинку — дайте ей новое имя. hidden: true — убрать из Мастерской (у кого стоит, останется в «Моих модах»). min — нужна версия скрипта не ниже. Интерьеры (kind int, pack: true) собирает packs/<id>/build.py: files = [{src, dst}], dst только внутри modloader/ и moonloader/*.lua.",
  "items": [
   {
    "id": "pung_10500",
@@ -38,6 +38,170 @@
     [
      "FOLDER",
      "Файлы игры не меняются: заменка лежит отдельной папкой"
+    ],
+    [
+     "POWER_OFF",
+     "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
+   "id": "bw_realty",
+   "kind": "int",
+   "pack": true,
+   "min": "1.1.0",
+   "ready": true,
+   "name": "ЧБ Риелторка",
+   "sub": "Риелторское агентство в чёрно-белом стиле",
+   "place": "Риелторское агентство, Лас-Вентурас",
+   "size": "6.3 МБ",
+   "ver": "1.0",
+   "seo": "чб риелторка риэлторка риелтор риэлтор агентство недвижимость интерьер чёрно белый черно белая монохром мрамор лв лас вентурас realty office interior bw black white тёмный офис звезда",
+   "files": [
+    {
+     "src": "papaerchaseoffice.txd",
+     "dst": "modloader/QWE BW Realty/papaerchaseoffice.txd"
+    },
+    {
+     "src": "paperchase01.dff",
+     "dst": "modloader/QWE BW Realty/paperchase01.dff"
+    },
+    {
+     "src": "paperchase02.dff",
+     "dst": "modloader/QWE BW Realty/paperchase02.dff"
+    },
+    {
+     "src": "paperchase03.dff",
+     "dst": "modloader/QWE BW Realty/paperchase03.dff"
+    },
+    {
+     "src": "paperchase04.dff",
+     "dst": "modloader/QWE BW Realty/paperchase04.dff"
+    },
+    {
+     "src": "paperchase07.dff",
+     "dst": "modloader/QWE BW Realty/paperchase07.dff"
+    },
+    {
+     "src": "paperchase08.dff",
+     "dst": "modloader/QWE BW Realty/paperchase08.dff"
+    },
+    {
+     "src": "paperchase_bits2.txd",
+     "dst": "modloader/QWE BW Realty/paperchase_bits2.txd"
+    },
+    {
+     "src": "paperchase_glass.dff",
+     "dst": "modloader/QWE BW Realty/paperchase_glass.dff"
+    },
+    {
+     "src": "paperchase_stairs.dff",
+     "dst": "modloader/QWE BW Realty/paperchase_stairs.dff"
+    },
+    {
+     "src": "paperchaseBits.txd",
+     "dst": "modloader/QWE BW Realty/paperchaseBits.txd"
+    },
+    {
+     "src": "qwe_agency_props.ide",
+     "dst": "modloader/QWE BW Realty Props/data/maps/interior/qwe_agency_props.ide"
+    },
+    {
+     "src": "dynamic2.col",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/dynamic2.col"
+    },
+    {
+     "src": "qwe_agencydoor.dff",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_agencydoor.dff"
+    },
+    {
+     "src": "qwe_agencyexit.dff",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_agencyexit.dff"
+    },
+    {
+     "src": "qwe_chromestar.dff",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_chromestar.dff"
+    },
+    {
+     "src": "qwe_door.txd",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_door.txd"
+    },
+    {
+     "src": "qwe_exit.txd",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_exit.txd"
+    },
+    {
+     "src": "qwe_star.txd",
+     "dst": "modloader/QWE BW Realty Props/gta3.img/qwe_star.txd"
+    },
+    {
+     "src": "props_readme.txt",
+     "dst": "modloader/QWE BW Realty Props/readme.txt"
+    },
+    {
+     "src": "qwe_bw_realty.lua",
+     "dst": "moonloader/QWE BW Realty.lua"
+    }
+   ],
+   "bytes": {
+    "papaerchaseoffice.txd": 2132652,
+    "paperchase01.dff": 1424348,
+    "paperchase02.dff": 87000,
+    "paperchase03.dff": 664084,
+    "paperchase04.dff": 41888,
+    "paperchase07.dff": 826724,
+    "paperchase08.dff": 35576,
+    "paperchase_bits2.txd": 133624,
+    "paperchase_glass.dff": 21308,
+    "paperchase_stairs.dff": 93521,
+    "paperchaseBits.txd": 646284,
+    "qwe_agency_props.ide": 138,
+    "dynamic2.col": 113832,
+    "qwe_agencydoor.dff": 1675,
+    "qwe_agencyexit.dff": 3995,
+    "qwe_chromestar.dff": 26331,
+    "qwe_door.txd": 349752,
+    "qwe_exit.txd": 1192,
+    "qwe_star.txd": 884,
+    "props_readme.txt": 45,
+    "qwe_bw_realty.lua": 16081
+   },
+   "legacy": [
+    "modloader/QWE Realty Premium Test/papaerchaseoffice.txd",
+    "modloader/QWE Realty Premium Test/paperchase01.dff",
+    "modloader/QWE Realty Premium Test/paperchase02.dff",
+    "modloader/QWE Realty Premium Test/paperchase03.dff",
+    "modloader/QWE Realty Premium Test/paperchase04.dff",
+    "modloader/QWE Realty Premium Test/paperchase07.dff",
+    "modloader/QWE Realty Premium Test/paperchase08.dff",
+    "modloader/QWE Realty Premium Test/paperchase_bits2.txd",
+    "modloader/QWE Realty Premium Test/paperchase_glass.dff",
+    "modloader/QWE Realty Premium Test/paperchase_stairs.dff",
+    "modloader/QWE Realty Premium Test/paperchaseBits.txd",
+    "modloader/QWE Agency Props Startup/data/maps/interior/qwe_agency_props.ide",
+    "modloader/QWE Agency Props Startup/gta3.img/dynamic2.col",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_agencydoor.dff",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_agencyexit.dff",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_chromestar.dff",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_door.txd",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_exit.txd",
+    "modloader/QWE Agency Props Startup/gta3.img/qwe_star.txd",
+    "modloader/QWE Agency Props Startup/readme.txt",
+    "moonloader/QWE Realty Clean Floor.lua",
+    "moonloader/QWE Realty Furniture.lua",
+    "moonloader/QWE Realty Native Props.lua"
+   ],
+   "card": null,
+   "shots": [],
+   "about": "Полностью новый вид риелторского агентства: белый мрамор на полу, тёмные стены и мебель, дымчатое стекло. Вместо домиков на стойках крутятся серые звёзды, мусор с пола убран.",
+   "facts": [
+    [
+     "EYE",
+     "Видите только вы"
+    ],
+    [
+     "BUILDING",
+     "Меняется только агентство, другие места прежние"
     ],
     [
      "POWER_OFF",
