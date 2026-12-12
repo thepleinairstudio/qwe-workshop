@@ -1,14 +1,18 @@
 {
-  "version": "1.0.0",
-  "date": "11.12.2026",
+  "version": "1.1.0",
+  "date": "12.12.2026",
   "file": "moonloader/QWE Workshop.lua",
   "core": "moonloader/qwe_workshop_core.dat",
   "notes": [
+    [
+      "1.1.0",
+      "Новая вкладка «Утилиты». Первая утилита: QWE Menu, больше FPS."
+    ],
     [
       "1.0.0",
       "Первый релиз QWE Workshop: Мастерская заменок скинов, вкладка «Мои моды», быстрый поиск, все скрипты QWE в одном окне."
     ]
   ],
-  "size": 245503,
+  "size": 247057,
   "loader": 4
 }
