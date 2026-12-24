@@ -374,7 +374,7 @@
     "moonloader/QWE Realty.lua"
    ],
    "card": [
-    "bw_realty_v3_card.png",
+    "bw_realty_n_card.png",
     810,
     966
    ],
@@ -560,15 +560,15 @@
     ]
    },
    "card": [
-    "bear_graphite_card.png",
-    670,
-    816
+    "bear_graphite_n_card.png",
+    810,
+    966
    ],
    "shots": [
     [
-     "bear_graphite_1.png",
-     884,
-     1288,
+     "bear_graphite_n_1.png",
+     870,
+     1160,
      "Сет целиком"
     ]
    ],
