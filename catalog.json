@@ -2,6 +2,632 @@
  "_help": "Каталог QWE Workshop. Новая заменка: файлы в moonloader/resource/qwe_workshop/items/<id>/, превью в .../previews/, запись сюда. Сменили файлы — обновите bytes; сменили картинку — дайте ей новое имя. hidden: true — убрать из Мастерской (у кого стоит, останется в «Моих модах»). min — нужна версия скрипта не ниже. Интерьеры (kind int, pack: true) собирает packs/<id>/build.py: files = [{src, dst}], dst только внутри modloader/ и moonloader/*.lua.",
  "items": [
   {
+   "id": "toys_map",
+   "kind": "map",
+   "pack": true,
+   "min": "1.1.0",
+   "ready": true,
+   "name": "Карта ёлочных игрушек",
+   "sub": "Большая карта и мини-карта",
+   "place": "Большая карта и мини-карта",
+   "size": "19.2 МБ",
+   "ver": "1.1",
+   "seo": "карта игрушки ёлочные елочные новый год новогодняя ёлка елка снежинка мишура шар трость снеговик сосулька подарки санта радар миникарта мини карта метки точки спавн map radar",
+   "files": [
+    {
+     "src": "tm11_radar00.txd",
+     "dst": "modloader/QWE Toy Map/radar00.txd"
+    },
+    {
+     "src": "tm11_radar01.txd",
+     "dst": "modloader/QWE Toy Map/radar01.txd"
+    },
+    {
+     "src": "tm11_radar02.txd",
+     "dst": "modloader/QWE Toy Map/radar02.txd"
+    },
+    {
+     "src": "tm11_radar03.txd",
+     "dst": "modloader/QWE Toy Map/radar03.txd"
+    },
+    {
+     "src": "tm11_radar04.txd",
+     "dst": "modloader/QWE Toy Map/radar04.txd"
+    },
+    {
+     "src": "tm11_radar05.txd",
+     "dst": "modloader/QWE Toy Map/radar05.txd"
+    },
+    {
+     "src": "tm11_radar07.txd",
+     "dst": "modloader/QWE Toy Map/radar07.txd"
+    },
+    {
+     "src": "tm11_radar08.txd",
+     "dst": "modloader/QWE Toy Map/radar08.txd"
+    },
+    {
+     "src": "tm11_radar09.txd",
+     "dst": "modloader/QWE Toy Map/radar09.txd"
+    },
+    {
+     "src": "tm11_radar10.txd",
+     "dst": "modloader/QWE Toy Map/radar10.txd"
+    },
+    {
+     "src": "tm11_radar11.txd",
+     "dst": "modloader/QWE Toy Map/radar11.txd"
+    },
+    {
+     "src": "tm11_radar12.txd",
+     "dst": "modloader/QWE Toy Map/radar12.txd"
+    },
+    {
+     "src": "tm11_radar13.txd",
+     "dst": "modloader/QWE Toy Map/radar13.txd"
+    },
+    {
+     "src": "tm11_radar14.txd",
+     "dst": "modloader/QWE Toy Map/radar14.txd"
+    },
+    {
+     "src": "tm11_radar18.txd",
+     "dst": "modloader/QWE Toy Map/radar18.txd"
+    },
+    {
+     "src": "tm11_radar19.txd",
+     "dst": "modloader/QWE Toy Map/radar19.txd"
+    },
+    {
+     "src": "tm11_radar20.txd",
+     "dst": "modloader/QWE Toy Map/radar20.txd"
+    },
+    {
+     "src": "tm11_radar21.txd",
+     "dst": "modloader/QWE Toy Map/radar21.txd"
+    },
+    {
+     "src": "tm11_radar23.txd",
+     "dst": "modloader/QWE Toy Map/radar23.txd"
+    },
+    {
+     "src": "tm11_radar24.txd",
+     "dst": "modloader/QWE Toy Map/radar24.txd"
+    },
+    {
+     "src": "tm11_radar25.txd",
+     "dst": "modloader/QWE Toy Map/radar25.txd"
+    },
+    {
+     "src": "tm11_radar26.txd",
+     "dst": "modloader/QWE Toy Map/radar26.txd"
+    },
+    {
+     "src": "tm11_radar29.txd",
+     "dst": "modloader/QWE Toy Map/radar29.txd"
+    },
+    {
+     "src": "tm11_radar31.txd",
+     "dst": "modloader/QWE Toy Map/radar31.txd"
+    },
+    {
+     "src": "tm11_radar32.txd",
+     "dst": "modloader/QWE Toy Map/radar32.txd"
+    },
+    {
+     "src": "tm11_radar33.txd",
+     "dst": "modloader/QWE Toy Map/radar33.txd"
+    },
+    {
+     "src": "tm11_radar34.txd",
+     "dst": "modloader/QWE Toy Map/radar34.txd"
+    },
+    {
+     "src": "tm11_radar35.txd",
+     "dst": "modloader/QWE Toy Map/radar35.txd"
+    },
+    {
+     "src": "tm11_radar36.txd",
+     "dst": "modloader/QWE Toy Map/radar36.txd"
+    },
+    {
+     "src": "tm11_radar37.txd",
+     "dst": "modloader/QWE Toy Map/radar37.txd"
+    },
+    {
+     "src": "tm11_radar38.txd",
+     "dst": "modloader/QWE Toy Map/radar38.txd"
+    },
+    {
+     "src": "tm11_radar40.txd",
+     "dst": "modloader/QWE Toy Map/radar40.txd"
+    },
+    {
+     "src": "tm11_radar41.txd",
+     "dst": "modloader/QWE Toy Map/radar41.txd"
+    },
+    {
+     "src": "tm11_radar42.txd",
+     "dst": "modloader/QWE Toy Map/radar42.txd"
+    },
+    {
+     "src": "tm11_radar44.txd",
+     "dst": "modloader/QWE Toy Map/radar44.txd"
+    },
+    {
+     "src": "tm11_radar45.txd",
+     "dst": "modloader/QWE Toy Map/radar45.txd"
+    },
+    {
+     "src": "tm11_radar46.txd",
+     "dst": "modloader/QWE Toy Map/radar46.txd"
+    },
+    {
+     "src": "tm11_radar47.txd",
+     "dst": "modloader/QWE Toy Map/radar47.txd"
+    },
+    {
+     "src": "tm11_radar48.txd",
+     "dst": "modloader/QWE Toy Map/radar48.txd"
+    },
+    {
+     "src": "tm11_radar49.txd",
+     "dst": "modloader/QWE Toy Map/radar49.txd"
+    },
+    {
+     "src": "tm11_radar50.txd",
+     "dst": "modloader/QWE Toy Map/radar50.txd"
+    },
+    {
+     "src": "tm11_radar51.txd",
+     "dst": "modloader/QWE Toy Map/radar51.txd"
+    },
+    {
+     "src": "tm11_radar52.txd",
+     "dst": "modloader/QWE Toy Map/radar52.txd"
+    },
+    {
+     "src": "tm11_radar53.txd",
+     "dst": "modloader/QWE Toy Map/radar53.txd"
+    },
+    {
+     "src": "tm11_radar54.txd",
+     "dst": "modloader/QWE Toy Map/radar54.txd"
+    },
+    {
+     "src": "tm11_radar55.txd",
+     "dst": "modloader/QWE Toy Map/radar55.txd"
+    },
+    {
+     "src": "tm11_radar56.txd",
+     "dst": "modloader/QWE Toy Map/radar56.txd"
+    },
+    {
+     "src": "tm11_radar57.txd",
+     "dst": "modloader/QWE Toy Map/radar57.txd"
+    },
+    {
+     "src": "tm11_radar58.txd",
+     "dst": "modloader/QWE Toy Map/radar58.txd"
+    },
+    {
+     "src": "tm11_radar59.txd",
+     "dst": "modloader/QWE Toy Map/radar59.txd"
+    },
+    {
+     "src": "tm11_radar60.txd",
+     "dst": "modloader/QWE Toy Map/radar60.txd"
+    },
+    {
+     "src": "tm11_radar61.txd",
+     "dst": "modloader/QWE Toy Map/radar61.txd"
+    },
+    {
+     "src": "tm11_radar62.txd",
+     "dst": "modloader/QWE Toy Map/radar62.txd"
+    },
+    {
+     "src": "tm11_radar64.txd",
+     "dst": "modloader/QWE Toy Map/radar64.txd"
+    },
+    {
+     "src": "tm11_radar65.txd",
+     "dst": "modloader/QWE Toy Map/radar65.txd"
+    },
+    {
+     "src": "tm11_radar66.txd",
+     "dst": "modloader/QWE Toy Map/radar66.txd"
+    },
+    {
+     "src": "tm11_radar68.txd",
+     "dst": "modloader/QWE Toy Map/radar68.txd"
+    },
+    {
+     "src": "tm11_radar69.txd",
+     "dst": "modloader/QWE Toy Map/radar69.txd"
+    },
+    {
+     "src": "tm11_radar70.txd",
+     "dst": "modloader/QWE Toy Map/radar70.txd"
+    },
+    {
+     "src": "tm11_radar72.txd",
+     "dst": "modloader/QWE Toy Map/radar72.txd"
+    },
+    {
+     "src": "tm11_radar73.txd",
+     "dst": "modloader/QWE Toy Map/radar73.txd"
+    },
+    {
+     "src": "tm11_radar74.txd",
+     "dst": "modloader/QWE Toy Map/radar74.txd"
+    },
+    {
+     "src": "tm11_radar76.txd",
+     "dst": "modloader/QWE Toy Map/radar76.txd"
+    },
+    {
+     "src": "tm11_radar77.txd",
+     "dst": "modloader/QWE Toy Map/radar77.txd"
+    },
+    {
+     "src": "tm11_radar78.txd",
+     "dst": "modloader/QWE Toy Map/radar78.txd"
+    },
+    {
+     "src": "tm11_radar79.txd",
+     "dst": "modloader/QWE Toy Map/radar79.txd"
+    },
+    {
+     "src": "tm11_radar80.txd",
+     "dst": "modloader/QWE Toy Map/radar80.txd"
+    },
+    {
+     "src": "tm11_radar81.txd",
+     "dst": "modloader/QWE Toy Map/radar81.txd"
+    },
+    {
+     "src": "tm11_radar82.txd",
+     "dst": "modloader/QWE Toy Map/radar82.txd"
+    },
+    {
+     "src": "tm11_radar84.txd",
+     "dst": "modloader/QWE Toy Map/radar84.txd"
+    },
+    {
+     "src": "tm11_radar85.txd",
+     "dst": "modloader/QWE Toy Map/radar85.txd"
+    },
+    {
+     "src": "tm11_radar86.txd",
+     "dst": "modloader/QWE Toy Map/radar86.txd"
+    },
+    {
+     "src": "tm11_radar87.txd",
+     "dst": "modloader/QWE Toy Map/radar87.txd"
+    },
+    {
+     "src": "tm11_radar88.txd",
+     "dst": "modloader/QWE Toy Map/radar88.txd"
+    },
+    {
+     "src": "tm11_radar89.txd",
+     "dst": "modloader/QWE Toy Map/radar89.txd"
+    },
+    {
+     "src": "tm11_radar91.txd",
+     "dst": "modloader/QWE Toy Map/radar91.txd"
+    },
+    {
+     "src": "tm11_radar92.txd",
+     "dst": "modloader/QWE Toy Map/radar92.txd"
+    },
+    {
+     "src": "tm11_radar93.txd",
+     "dst": "modloader/QWE Toy Map/radar93.txd"
+    },
+    {
+     "src": "tm11_radar94.txd",
+     "dst": "modloader/QWE Toy Map/radar94.txd"
+    },
+    {
+     "src": "tm11_radar97.txd",
+     "dst": "modloader/QWE Toy Map/radar97.txd"
+    },
+    {
+     "src": "tm11_radar98.txd",
+     "dst": "modloader/QWE Toy Map/radar98.txd"
+    },
+    {
+     "src": "tm11_radar99.txd",
+     "dst": "modloader/QWE Toy Map/radar99.txd"
+    },
+    {
+     "src": "tm11_radar100.txd",
+     "dst": "modloader/QWE Toy Map/radar100.txd"
+    },
+    {
+     "src": "tm11_radar101.txd",
+     "dst": "modloader/QWE Toy Map/radar101.txd"
+    },
+    {
+     "src": "tm11_radar102.txd",
+     "dst": "modloader/QWE Toy Map/radar102.txd"
+    },
+    {
+     "src": "tm11_radar103.txd",
+     "dst": "modloader/QWE Toy Map/radar103.txd"
+    },
+    {
+     "src": "tm11_radar104.txd",
+     "dst": "modloader/QWE Toy Map/radar104.txd"
+    },
+    {
+     "src": "tm11_radar105.txd",
+     "dst": "modloader/QWE Toy Map/radar105.txd"
+    },
+    {
+     "src": "tm11_radar106.txd",
+     "dst": "modloader/QWE Toy Map/radar106.txd"
+    },
+    {
+     "src": "tm11_radar107.txd",
+     "dst": "modloader/QWE Toy Map/radar107.txd"
+    },
+    {
+     "src": "tm11_radar110.txd",
+     "dst": "modloader/QWE Toy Map/radar110.txd"
+    },
+    {
+     "src": "tm11_radar113.txd",
+     "dst": "modloader/QWE Toy Map/radar113.txd"
+    },
+    {
+     "src": "tm11_radar114.txd",
+     "dst": "modloader/QWE Toy Map/radar114.txd"
+    },
+    {
+     "src": "tm11_radar115.txd",
+     "dst": "modloader/QWE Toy Map/radar115.txd"
+    },
+    {
+     "src": "tm11_radar116.txd",
+     "dst": "modloader/QWE Toy Map/radar116.txd"
+    },
+    {
+     "src": "tm11_radar117.txd",
+     "dst": "modloader/QWE Toy Map/radar117.txd"
+    },
+    {
+     "src": "tm11_radar118.txd",
+     "dst": "modloader/QWE Toy Map/radar118.txd"
+    },
+    {
+     "src": "tm11_radar119.txd",
+     "dst": "modloader/QWE Toy Map/radar119.txd"
+    },
+    {
+     "src": "tm11_radar121.txd",
+     "dst": "modloader/QWE Toy Map/radar121.txd"
+    },
+    {
+     "src": "tm11_radar122.txd",
+     "dst": "modloader/QWE Toy Map/radar122.txd"
+    },
+    {
+     "src": "tm11_radar125.txd",
+     "dst": "modloader/QWE Toy Map/radar125.txd"
+    },
+    {
+     "src": "tm11_radar126.txd",
+     "dst": "modloader/QWE Toy Map/radar126.txd"
+    },
+    {
+     "src": "tm11_radar127.txd",
+     "dst": "modloader/QWE Toy Map/radar127.txd"
+    },
+    {
+     "src": "tm11_radar128.txd",
+     "dst": "modloader/QWE Toy Map/radar128.txd"
+    },
+    {
+     "src": "tm11_radar129.txd",
+     "dst": "modloader/QWE Toy Map/radar129.txd"
+    },
+    {
+     "src": "tm11_radar130.txd",
+     "dst": "modloader/QWE Toy Map/radar130.txd"
+    },
+    {
+     "src": "tm11_radar131.txd",
+     "dst": "modloader/QWE Toy Map/radar131.txd"
+    },
+    {
+     "src": "tm11_radar133.txd",
+     "dst": "modloader/QWE Toy Map/radar133.txd"
+    },
+    {
+     "src": "tm11_radar134.txd",
+     "dst": "modloader/QWE Toy Map/radar134.txd"
+    },
+    {
+     "src": "tm11_radar138.txd",
+     "dst": "modloader/QWE Toy Map/radar138.txd"
+    },
+    {
+     "src": "tm11_radar139.txd",
+     "dst": "modloader/QWE Toy Map/radar139.txd"
+    },
+    {
+     "src": "tm11_radar140.txd",
+     "dst": "modloader/QWE Toy Map/radar140.txd"
+    },
+    {
+     "src": "tm11_radar141.txd",
+     "dst": "modloader/QWE Toy Map/radar141.txd"
+    },
+    {
+     "src": "tm11_radar142.txd",
+     "dst": "modloader/QWE Toy Map/radar142.txd"
+    },
+    {
+     "src": "tm11_radar143.txd",
+     "dst": "modloader/QWE Toy Map/radar143.txd"
+    }
+   ],
+   "bytes": {
+    "tm11_radar00.txd": 174956,
+    "tm11_radar01.txd": 174956,
+    "tm11_radar02.txd": 174956,
+    "tm11_radar03.txd": 174956,
+    "tm11_radar04.txd": 174956,
+    "tm11_radar05.txd": 174956,
+    "tm11_radar07.txd": 174956,
+    "tm11_radar08.txd": 174956,
+    "tm11_radar09.txd": 174956,
+    "tm11_radar10.txd": 174956,
+    "tm11_radar11.txd": 174956,
+    "tm11_radar12.txd": 174956,
+    "tm11_radar13.txd": 174956,
+    "tm11_radar14.txd": 174956,
+    "tm11_radar18.txd": 174956,
+    "tm11_radar19.txd": 174956,
+    "tm11_radar20.txd": 174956,
+    "tm11_radar21.txd": 174956,
+    "tm11_radar23.txd": 174956,
+    "tm11_radar24.txd": 174956,
+    "tm11_radar25.txd": 174956,
+    "tm11_radar26.txd": 174956,
+    "tm11_radar29.txd": 174956,
+    "tm11_radar31.txd": 174956,
+    "tm11_radar32.txd": 174956,
+    "tm11_radar33.txd": 174956,
+    "tm11_radar34.txd": 174956,
+    "tm11_radar35.txd": 174956,
+    "tm11_radar36.txd": 174956,
+    "tm11_radar37.txd": 174956,
+    "tm11_radar38.txd": 174956,
+    "tm11_radar40.txd": 174956,
+    "tm11_radar41.txd": 174956,
+    "tm11_radar42.txd": 174956,
+    "tm11_radar44.txd": 174956,
+    "tm11_radar45.txd": 174956,
+    "tm11_radar46.txd": 174956,
+    "tm11_radar47.txd": 174956,
+    "tm11_radar48.txd": 174956,
+    "tm11_radar49.txd": 174956,
+    "tm11_radar50.txd": 174956,
+    "tm11_radar51.txd": 174956,
+    "tm11_radar52.txd": 174956,
+    "tm11_radar53.txd": 174956,
+    "tm11_radar54.txd": 174956,
+    "tm11_radar55.txd": 174956,
+    "tm11_radar56.txd": 174956,
+    "tm11_radar57.txd": 174956,
+    "tm11_radar58.txd": 174956,
+    "tm11_radar59.txd": 174956,
+    "tm11_radar60.txd": 174956,
+    "tm11_radar61.txd": 174956,
+    "tm11_radar62.txd": 174956,
+    "tm11_radar64.txd": 174956,
+    "tm11_radar65.txd": 174956,
+    "tm11_radar66.txd": 174956,
+    "tm11_radar68.txd": 174956,
+    "tm11_radar69.txd": 174956,
+    "tm11_radar70.txd": 174956,
+    "tm11_radar72.txd": 174956,
+    "tm11_radar73.txd": 174956,
+    "tm11_radar74.txd": 174956,
+    "tm11_radar76.txd": 174956,
+    "tm11_radar77.txd": 174956,
+    "tm11_radar78.txd": 174956,
+    "tm11_radar79.txd": 174956,
+    "tm11_radar80.txd": 174956,
+    "tm11_radar81.txd": 174956,
+    "tm11_radar82.txd": 174956,
+    "tm11_radar84.txd": 174956,
+    "tm11_radar85.txd": 174956,
+    "tm11_radar86.txd": 174956,
+    "tm11_radar87.txd": 174956,
+    "tm11_radar88.txd": 174956,
+    "tm11_radar89.txd": 174956,
+    "tm11_radar91.txd": 174956,
+    "tm11_radar92.txd": 174956,
+    "tm11_radar93.txd": 174956,
+    "tm11_radar94.txd": 174956,
+    "tm11_radar97.txd": 174956,
+    "tm11_radar98.txd": 174956,
+    "tm11_radar99.txd": 174956,
+    "tm11_radar100.txd": 174956,
+    "tm11_radar101.txd": 174956,
+    "tm11_radar102.txd": 174956,
+    "tm11_radar103.txd": 174956,
+    "tm11_radar104.txd": 174956,
+    "tm11_radar105.txd": 174956,
+    "tm11_radar106.txd": 174956,
+    "tm11_radar107.txd": 174956,
+    "tm11_radar110.txd": 174956,
+    "tm11_radar113.txd": 174956,
+    "tm11_radar114.txd": 174956,
+    "tm11_radar115.txd": 174956,
+    "tm11_radar116.txd": 174956,
+    "tm11_radar117.txd": 174956,
+    "tm11_radar118.txd": 174956,
+    "tm11_radar119.txd": 174956,
+    "tm11_radar121.txd": 174956,
+    "tm11_radar122.txd": 174956,
+    "tm11_radar125.txd": 174956,
+    "tm11_radar126.txd": 174956,
+    "tm11_radar127.txd": 174956,
+    "tm11_radar128.txd": 174956,
+    "tm11_radar129.txd": 174956,
+    "tm11_radar130.txd": 174956,
+    "tm11_radar131.txd": 174956,
+    "tm11_radar133.txd": 174956,
+    "tm11_radar134.txd": 174956,
+    "tm11_radar138.txd": 174956,
+    "tm11_radar139.txd": 174956,
+    "tm11_radar140.txd": 174956,
+    "tm11_radar141.txd": 174956,
+    "tm11_radar142.txd": 174956,
+    "tm11_radar143.txd": 174956
+   },
+   "card": [
+    "toys_map_1_1_card.png",
+    900,
+    900
+   ],
+   "shots": [
+    [
+     "toys_map_1_1_1.png",
+     1000,
+     1000,
+     "Вся карта штата"
+    ],
+    [
+     "toys_map_1_1_2.png",
+     1000,
+     1000,
+     "San Fierro крупно"
+    ]
+   ],
+   "about": "Места, где появляются ёлочные игрушки, прямо на карте игры. Жёлтые точки: снежинка, мишура, стеклянный шар, леденцовая трость и фарфоровый снеговик, на одном месте бывают разные. Фиолетовые звёздочки: хрустальные сосульки.",
+   "facts": [
+    [
+     "LOCATION_DOT",
+     "274 мест с игрушками и 7 с сосульками"
+    ],
+    [
+     "EYE",
+     "Карту видите только вы"
+    ],
+    [
+     "POWER_OFF",
+     "Выключить или удалить можно в любой момент"
+    ]
+   ]
+  },
+  {
    "id": "pung_10500",
    "kind": "skin",
    "ready": true,
@@ -222,7 +848,7 @@
    "kind": "int",
    "pack": true,
    "min": "1.1.0",
-   "ready": true,
+   "ready": false,
    "name": "ЧБ Риелторка",
    "sub": "Риелторское агентство в чёрно-белом стиле",
    "place": "Риелторское агентство, Лас-Вентурас",
@@ -323,31 +949,7 @@
      "dst": "moonloader/QWE BW Realty.lua"
     }
    ],
-   "bytes": {
-    "papaerchaseoffice.txd": 2132652,
-    "paperchase01.dff": 1424348,
-    "paperchase02.dff": 87000,
-    "paperchase03.dff": 664084,
-    "paperchase04.dff": 41888,
-    "paperchase07.dff": 826724,
-    "paperchase08.dff": 35576,
-    "paperchase_bits2.txd": 133624,
-    "paperchase_glass.dff": 21308,
-    "paperchase_stairs.dff": 93521,
-    "paperchaseBits.txd": 646284,
-    "qwe_agency_props.ide": 180,
-    "dynamic2.col": 113952,
-    "qwe_agencydoor.dff": 1675,
-    "qwe_agencyexit.dff": 3995,
-    "qwe_chromestar.dff": 26331,
-    "qwe_door.txd": 349752,
-    "qwe_exit.txd": 1192,
-    "qwe_star.txd": 884,
-    "props_readme.txt": 45,
-    "qwe_agencychart.dff": 15580,
-    "qwe_chart.txd": 174980,
-    "qwe_bw_realty.lua": 16195
-   },
+   "bytes": {},
    "legacy": [
     "modloader/QWE Realty Premium Test/papaerchaseoffice.txd",
     "modloader/QWE Realty Premium Test/paperchase01.dff",
@@ -378,47 +980,15 @@
     810,
     966
    ],
-   "shots": [
-    [
-     "bw_realty_v2_1.png",
-     1200,
-     840,
-     "Вход в зал с макетом города"
-    ],
-    [
-     "bw_realty_v2_2.png",
-     1200,
-     840,
-     "Холл агентства"
-    ],
-    [
-     "bw_realty_v2_3.png",
-     1200,
-     840,
-     "Кабинет риелтора"
-    ],
-    [
-     "bw_realty_v2_4.png",
-     1200,
-     840,
-     "Холл, вид на выход"
-    ]
-   ],
-   "about": "Полностью новый вид риелторского агентства: белый мрамор на полу, тёмные стены и мебель, дымчатое стекло. Вместо домиков на стойках крутятся серые звёзды, значок доходов серый, стрелка выхода белая, мусор с пола убран.",
+   "shots": [],
+   "about": "Убрана из Мастерской: конфликтует с новым сетом SteamPunk. Удалите её, если она ещё стоит.",
    "facts": [
     [
-     "EYE",
-     "Видите только вы"
-    ],
-    [
-     "BUILDING",
-     "Меняется только агентство, другие места прежние"
-    ],
-    [
-     "POWER_OFF",
-     "Выключить или удалить можно в любой момент"
+     "TRIANGLE_EXCLAMATION",
+     "Конфликтует с сетом SteamPunk"
     ]
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "bear_graphite",
